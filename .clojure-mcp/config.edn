@@ -1,0 +1,19 @@
+{;; Tools to enable from clojure-mcp. We disable tools that overlap with Claude
+ ;; Code's native capabilities (grep, glob_files, bash) but KEEP read_file,
+ ;; file_edit, and file_write so that all Clojure file modifications go through
+ ;; clojure-mcp's timestamp tracker (write-file-guard). read_file is required to
+ ;; register files with the tracker before clojure_edit/file_edit can modify them.
+ :enable-tools [:clojure_eval
+                :clojure_edit
+                :clojure_edit_replace_sexp
+                :read_file
+                :file_edit
+                :file_write
+                :list_nrepl_ports
+                :paren_repair
+                :deps_grep
+                :deps_read
+                :deps_list]
+ ;; Single project rooted at the repo root.
+ :allowed-directories ["."]
+ :cljfmt false}
