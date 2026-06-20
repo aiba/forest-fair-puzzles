@@ -1,4 +1,4 @@
-(ns forest-fair.core
+(ns forest-fair.puzzle1
   "Mile 6: A Forest Fair #1 (puzzle by Daniel King).
 
   Divide the forest into four equal regions. Each region must be
